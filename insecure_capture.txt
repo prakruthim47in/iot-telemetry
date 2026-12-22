@@ -1,0 +1,3 @@
+sensors/temp1 {"id": "temp1", "seq": 1, "temp": 26.2, "ts": 1797766856.2145238}
+sensors/temp1 {"id": "temp1", "seq": 2, "temp": 31.4, "ts": 1797766857.21574}
+sensors/temp1 {"id": "temp1", "seq": 3, "temp": 26.2, "ts": 1797766858.2171078}
